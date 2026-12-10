@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muesli privacy policy</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><a href="./"><img src="icon.png" alt="Muesli icon"></a><h1>Privacy policy</h1></header>
+<p class="lede">Last updated December 10, 2026.</p>
+<p>Muesli is a Mac app that helps you take meeting notes. This policy explains what data Muesli uses, where it goes and how you control it. Muesli has no accounts and no servers of its own: it runs on your Mac.</p>
+
+<h2>What Muesli stores on your Mac</h2>
+<ul>
+<li>The notes you write, the meeting transcripts, and the notes Muesli writes from them.</li>
+<li>For a meeting linked to your calendar: the event's title, time and the guests' display names. Guests' email addresses are not stored.</li>
+<li>Your API keys and your Google sign-in token, kept in the macOS Keychain.</li>
+</ul>
+<p>Muesli never saves audio. Sound from your microphone and from the call is held in memory only while it is sent for transcription.</p>
+
+<h2>What leaves your Mac, and why</h2>
+<ul>
+<li><strong>Audio, for transcription.</strong> While you record, audio is streamed to Deepgram, which turns it into text. Muesli keeps only the text.</li>
+<li><strong>Text, for writing your note.</strong> When you ask Muesli to write the complete note or answer a question about a meeting, your notes, that meeting's transcript and its calendar details are sent to OpenAI to produce the result.</li>
+<li><strong>Calendar requests, to Google.</strong> When Google Calendar is connected, Muesli asks Google for the event happening when you start recording.</li>
+</ul>
+<p>Muesli does not sell data, show ads, or use any analytics or tracking.</p>
+
+<h2>Google user data</h2>
+<p>If you connect Google Calendar, Muesli asks for read-only access to your calendar events (<code>calendar.events.readonly</code>). Muesli uses it only to find the meeting you are recording and show its title, time and guests' names in your note. Muesli never creates, edits or deletes calendar events, and does not share calendar data with anyone except as part of the note-writing request to OpenAI described above, which you start.</p>
+<p>Muesli's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Your control</h2>
+<ul>
+<li>Disconnect Google Calendar in Muesli's Settings. Muesli deletes its token and asks Google to revoke access. You can also remove access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li>To remove everything Muesli stored, quit Muesli and delete its folder, <code>~/Library/Application Support/Muesli</code>, and its items named Muesli in Keychain Access.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:knocknocknik@gmail.com">knocknocknik@gmail.com</a></p>
+<footer><a href="./">Muesli</a></footer>
+</main></body></html>
